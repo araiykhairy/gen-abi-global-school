@@ -1,0 +1,36 @@
+/* Design tokens — Gen Abi Global School v1
+   Sumber: docs/design-system.md + Color Sheet 11 Nov 2026.
+   Hanya 4 warna logo. Tanpa hijau. */
+
+:root {
+  /* Warna logo */
+  --sky: #39ABE0;
+  --pink: #E85172;
+  --yellow: #F9D118;
+  --navy: #1A4170;
+
+  /* Turunan (dipakai homepage v1) */
+  --navy-dark: #122F52;
+  --ink: #1A4170;
+  --muted: #4d6a88;
+  --bg: #EAF5FC;
+  --surface: #ffffff;
+  --line: #D8E6F0;
+
+  /* Versi aman untuk teks (kontras WCAG) */
+  --sky-text: #28789D;
+  --pink-text: #C54561;
+
+  /* Bentuk */
+  --radius: 16px;
+  --radius-pill: 999px;
+  --border: 2px solid var(--navy);
+
+  /* Font */
+  --font-heading: "Fredoka", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Layout */
+  --content-max: 1080px;
+  --section-padding: 44px 0;
+}
