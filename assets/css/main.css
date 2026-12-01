@@ -36,7 +36,7 @@
         --line-dark:#2A4E7C;
         --muted-dark:#A9C3D9;
         --edge-light:#D8E7F3;
-        --font-heading:"Fredoka","Nunito",sans-serif;
+        --font-heading:"Schibsted Grotesk","Nunito",sans-serif;
         --font-body:"Nunito",system-ui,sans-serif;
       }
       @media (prefers-color-scheme: dark){

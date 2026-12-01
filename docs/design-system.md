@@ -32,7 +32,7 @@ lalu biru, pink, kuning sebagai aksen).
 
 ## 2. Font
 
-- Judul: **Fredoka**, tebal, `line-height: 1.1`
+- Judul: **Schibsted Grotesk**, tebal, `line-height: 1.1`
   - H1: 32–54 px, H2: 26–38 px, H3 kartu: 22 px
 - Isi: **Nunito**, `line-height: 1.55`
   - Isi: 17 px, kecil / catatan: 13–14 px
@@ -70,7 +70,7 @@ Daycare / Holiday Talent Camp), jangan disamakan.
 - **Header:** putih, sticky, border bawah 2 px navy. Logo teks "Gen Abi".
 - **Age Picker:** tombol pill putih border navy, yang aktif latar kuning.
   Hasilnya di kotak putih border navy, lalu sorot kartu programnya.
-- **Harga:** angka besar Fredoka 28 px. Harga coret untuk harga sebelum
+- **Harga:** angka besar Schibsted Grotesk 28 px. Harga coret untuk harga sebelum
   diskon, warna redup. Label hemat: pill pink, teks putih.
 - **FAQ:** kotak putih border garis, judul tebal, klik untuk buka.
 - **Form kunjungan:** hanya 3 field (nama, usia anak, program).
@@ -85,7 +85,7 @@ Daycare / Holiday Talent Camp), jangan disamakan.
 
 ## 6. Aturan yang dikunci
 
-1. Tanpa hijau, tanpa font di luar Fredoka + Nunito.
+1. Tanpa hijau, tanpa font di luar Schibsted Grotesk + Nunito.
 2. Semua tombol WA ke `wa.me/6285624893772`.
 3. Kategori artikel hanya 3: Kegiatan, Parenting, Info PPDB.
 4. Foto asli Gen Abi saja, foto utama artikel 16:9 dan < 200 KB.
