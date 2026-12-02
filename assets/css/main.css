@@ -39,22 +39,6 @@
         --font-heading:"Schibsted Grotesk","Nunito",sans-serif;
         --font-body:"Nunito",system-ui,sans-serif;
       }
-      @media (prefers-color-scheme: dark){
-        :root{
-          --bg:#0D2748;
-          --bg-soft:#12325C;
-          --bg-softer:#0F2C52;
-          --card:#14335E;
-          --ink:#F4F9FD;
-          --body:#D8E7F3;
-          --muted:#A9C3D9;
-          --line:#7FB6D9;
-          --line-soft:#2A4E7C;
-          --sky-text:#7CC6EC;
-          --pink-text:#F49AB1;
-          --shadow:0 10px 30px rgba(0,0,0,.35);
-        }
-      }
       *{box-sizing:border-box}
       html,body{overflow-x:clip}
       :focus-visible{outline:3px solid var(--sky-text);outline-offset:2px}
@@ -102,7 +86,6 @@
       .brand-dots span:nth-child(1){background:var(--sky)}
       .brand-dots span:nth-child(2){background:var(--pink)}
       .brand-dots span:nth-child(3){background:var(--yellow)}
-      @media (prefers-color-scheme: dark){ .brand-dots span{border-color:var(--edge-light)} }
       .brand-name{font-family:var(--font-heading);font-weight:700;font-size:21px;color:var(--ink);line-height:1.05}
       .brand-sub{display:block;font-family:var(--font-body);font-weight:800;font-size:11px;letter-spacing:.22em;color:var(--muted)}
       nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
@@ -135,11 +118,6 @@
       .btn-navy:hover{background:var(--navy-hover)}
       .btn-ghost{background:transparent;color:var(--ink)}
       .btn-ghost:hover{background:var(--bg-soft)}
-      @media (prefers-color-scheme: dark){
-        .btn{border-color:var(--edge-light)}
-        .btn-yellow{border-color:var(--navy)}
-        .btn-ghost{color:var(--ink)}
-      }
       .btn svg{flex:none}
 
       /* ---------- Hero ---------- */
@@ -203,7 +181,6 @@
       .card .chip-pink{background:var(--pink-solid);color:var(--on-dark)}
       .chip-yellow{background:var(--yellow)}
       .card .chip-navy{background:var(--navy);color:var(--on-dark)}
-      @media (prefers-color-scheme: dark){ .chip-yellow{color:var(--navy)} }
       .card h3{font-size:22px;font-weight:600}
       .card ul{margin:2px 0 6px;padding-left:20px}
       .card li{margin-bottom:4px}
