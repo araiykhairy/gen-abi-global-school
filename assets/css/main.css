@@ -249,9 +249,8 @@
       .camp-card{
         background:var(--card);border:2px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
       }
-      .camp-img{aspect-ratio:3/1.15;overflow:hidden;background:var(--card)}
+      .camp-img{aspect-ratio:16/9;overflow:hidden;background:var(--card)}
       .camp-img>img{width:100%;height:100%;object-fit:cover;display:block}
-      @media (max-width:640px){ .camp-img{aspect-ratio:3/1.7} }
       .camp-body{padding:28px}
       .camp-body h2{font-size:clamp(28px,4.5vw,40px);font-weight:600;margin-bottom:8px}
       .camp-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin:16px 0}
