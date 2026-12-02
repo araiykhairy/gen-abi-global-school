@@ -275,8 +275,9 @@
       .slot svg{color:var(--sky-text)}
       .slot strong{font-family:var(--font-heading);font-weight:600;font-size:16.5px;color:var(--ink)}
       .slot span{font-size:13.5px;font-weight:700}
-      .gallery-photo{border:2px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);box-shadow:var(--shadow);aspect-ratio:4/2.9}
-      .gallery-photo img{width:100%;height:100%;aspect-ratio:4/2.9;object-fit:cover;display:block}
+      .gallery-photo{border:2px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
+      .gallery-photo .photo-frame{aspect-ratio:4/2.9;overflow:hidden}
+      .gallery-photo .photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
       .gallery-photo figcaption{padding:10px 14px;font-weight:800;font-size:15px;color:var(--ink)}
       .testi-card{
         background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
