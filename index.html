@@ -188,26 +188,56 @@
             <h2 id="team-title">Didukung profesional</h2>
             <p>Bukan cuma guru: ada dokter, psikolog, dan coach. Ini bagian dari janji Value Premium kami: fasilitas dan pendampingan yang biasanya hanya ada di sekolah mahal, dengan biaya yang tetap masuk akal.</p>
           </div>
-          <div class="grid-4">
-            <div class="team-card">
-              <p class="role">School Doctor</p>
-              <h3>Dr. Reevaldo Calvin</h3>
-              <p>Dokter sekolah yang memantau kesehatan anak-anak Gen Abi.</p>
+          <div class="team-carousel" id="teamCarousel">
+            <div class="car-viewport" id="carViewport" tabindex="0" aria-label="Carousel tim Gen Abi">
+              <div class="car-track" id="carTrack">
+                <article class="car-card" data-index="0">
+                  <div class="car-photo" style="background:#1A4170"><span class="car-initials">AW</span></div>
+                  <div class="car-plate"><h3>Angga Wijaya, S.MB., MBA.</h3><p>School Principal</p></div>
+                </article>
+                <article class="car-card" data-index="1">
+                  <div class="car-photo" style="background:#39ABE0"><span class="car-initials">FL</span></div>
+                  <div class="car-plate"><h3>dr. Floriyani Sp.PD., FINASIM</h3><p>School Doctor</p></div>
+                </article>
+                <article class="car-card" data-index="2">
+                  <div class="car-photo" style="background:#E85172"><span class="car-initials">RC</span></div>
+                  <div class="car-plate"><h3>Dr. Reevaldo Calvin</h3><p>School Doctor</p></div>
+                </article>
+                <article class="car-card" data-index="3">
+                  <div class="car-photo" style="background:#F9D118"><span class="car-initials" style="color:#1A4170">SA</span></div>
+                  <div class="car-plate"><h3>Sellvy Annekinda, M.Psi., Psikolog</h3><p>School Psychologist</p></div>
+                </article>
+                <article class="car-card" data-index="4">
+                  <div class="car-photo" style="background:#1A4170"><span class="car-initials">PR</span></div>
+                  <div class="car-plate"><h3>Putri Retna Mala Dewi, S.Psi</h3><p>School Psychologist</p></div>
+                </article>
+                <article class="car-card" data-index="5">
+                  <div class="car-photo" style="background:#39ABE0"><span class="car-initials">LN</span></div>
+                  <div class="car-plate"><h3>Lulu Nur Azizah, S.Pd.AUD</h3><p>Home Teacher Playgroup</p></div>
+                </article>
+                <article class="car-card" data-index="6">
+                  <div class="car-photo" style="background:#E85172"><span class="car-initials">NA</span></div>
+                  <div class="car-plate"><h3>Nadhira Azmi Fadhlani, S.Si</h3><p>Home Teacher TK</p></div>
+                </article>
+                <article class="car-card" data-index="7">
+                  <div class="car-photo" style="background:#F9D118"><span class="car-initials" style="color:#1A4170">DA</span></div>
+                  <div class="car-plate"><h3>Dyah Ayu Septiani, S.Tr.,Ak.</h3><p>Asisten Teacher</p></div>
+                </article>
+                <article class="car-card" data-index="8">
+                  <div class="car-photo" style="background:#1A4170"><span class="car-initials">NP</span></div>
+                  <div class="car-plate"><h3>Nuaraini Putri Perdani</h3><p>Assisten Playgroup</p></div>
+                </article>
+                <article class="car-card" data-index="9">
+                  <div class="car-photo" style="background:#39ABE0"><span class="car-initials">VF</span></div>
+                  <div class="car-plate"><h3>Valda Fahira Patrianova, S.Pd.</h3><p>School Coach</p></div>
+                </article>
+              </div>
             </div>
-            <div class="team-card">
-              <p class="role">School Psychologist</p>
-              <h3>Sellvy Annekinda, M.Psi., Psikolog</h3>
-              <p>Psikolog sekolah untuk memantau tumbuh kembang dan kesiapan belajar anak.</p>
-            </div>
-            <div class="team-card">
-              <p class="role">Home Teacher Playgroup</p>
-              <h3>Lulu Nur Azizah, S.Pd.AUD</h3>
-              <p>Guru pendamping utama anak-anak Playgroup.</p>
-            </div>
-            <div class="team-card">
-              <p class="role">School Coach</p>
-              <h3>Valda Fahira Patrianova, S.Pd.</h3>
-              <p>Coach Gymnastics &amp; Swimming untuk kegiatan sport anak.</p>
+            <div class="car-controls">
+              <button class="car-arrow" id="carPrev" type="button" aria-label="Guru sebelumnya">&#8249;</button>
+              <div class="car-progress" aria-hidden="true"><span id="carBar"></span></div>
+              <span class="car-count" id="carCount">1 / 10</span>
+              <button class="car-arrow" id="carNext" type="button" aria-label="Guru berikutnya">&#8250;</button>
             </div>
           </div>
         </div>
@@ -585,6 +615,93 @@
           var msg = "Halo Gen Abi, saya " + nama + ". Anak saya usia " + usia + ". Saya tertarik dengan: " + program + ". Mohon info langkah berikutnya.";
           window.open(waLink(msg), "_blank", "noopener");
         });
+
+        /* ---- Team carousel ---- */
+        var carousel = document.getElementById("teamCarousel");
+        if (carousel) {
+          var track = document.getElementById("carTrack");
+          var viewport = document.getElementById("carViewport");
+          var prevBtn = document.getElementById("carPrev");
+          var nextBtn = document.getElementById("carNext");
+          var countEl = document.getElementById("carCount");
+          var barEl = document.getElementById("carBar");
+          var cards = Array.prototype.slice.call(track.children);
+          var N = cards.length;
+          var CLONES = 2;
+          var index = 0;
+          var jumping = false;
+          /* Clone ujung-ujung supaya gesernya mulus (wrap-around). */
+          for (var c = N - CLONES; c < N; c++) {
+            var pre = cards[c].cloneNode(true);
+            pre.setAttribute("aria-hidden", "true");
+            track.insertBefore(pre, track.firstChild);
+          }
+          for (var c2 = 0; c2 < CLONES; c2++) {
+            var post = cards[c2].cloneNode(true);
+            post.setAttribute("aria-hidden", "true");
+            track.appendChild(post);
+          }
+          function cardW() { return cards[0].getBoundingClientRect().width; }
+          function gapW() {
+            var g = window.getComputedStyle(track).gap;
+            return g ? parseFloat(g) : 16;
+          }
+          function updateActive() {
+            var n = ((index % N) + N) % N;
+            Array.prototype.forEach.call(track.querySelectorAll(".car-card"), function(card) {
+              card.classList.toggle("active", parseInt(card.getAttribute("data-index"), 10) === n);
+            });
+            countEl.textContent = (n + 1) + " / " + N;
+            barEl.style.width = ((n + 1) / N * 100) + "%";
+          }
+          function position(animate) {
+            var w = cardW();
+            var pos = (index + CLONES) * (w + gapW());
+            var offset = viewport.clientWidth / 2 - (pos + w / 2);
+            track.style.transition = animate ? "" : "none";
+            track.style.transform = "translateX(" + offset + "px)";
+            updateActive();
+          }
+          function goTo(i, animate) {
+            index = i;
+            if (index > N - 1 || index < 0) {
+              jumping = true;
+            }
+            position(animate !== false);
+          }
+          track.addEventListener("transitionend", function(e) {
+            if (e.propertyName !== "transform" || !jumping) return;
+            jumping = false;
+            if (index > N - 1) index = 0;
+            if (index < 0) index = N - 1;
+            position(false);
+          });
+          prevBtn.addEventListener("click", function() { goTo(index - 1); });
+          nextBtn.addEventListener("click", function() { goTo(index + 1); });
+          track.addEventListener("click", function(e) {
+            var card = e.target.closest(".car-card");
+            if (!card) return;
+            var i = parseInt(card.getAttribute("data-index"), 10);
+            if (!isNaN(i) && i !== index) goTo(i);
+          });
+          viewport.addEventListener("keydown", function(e) {
+            if (e.key === "ArrowLeft") { e.preventDefault(); goTo(index - 1); }
+            if (e.key === "ArrowRight") { e.preventDefault(); goTo(index + 1); }
+          });
+          var touchX = null;
+          viewport.addEventListener("touchstart", function(e) {
+            touchX = e.changedTouches[0].clientX;
+          }, { passive: true });
+          viewport.addEventListener("touchend", function(e) {
+            if (touchX === null) return;
+            var dx = e.changedTouches[0].clientX - touchX;
+            touchX = null;
+            if (dx < -40) goTo(index + 1);
+            else if (dx > 40) goTo(index - 1);
+          }, { passive: true });
+          window.addEventListener("resize", function() { position(false); });
+          position(false);
+        }
 
         /* ---- Footer year ---- */
         document.getElementById("year").textContent = new Date().getFullYear();
