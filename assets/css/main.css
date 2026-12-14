@@ -395,6 +395,9 @@
       footer.site h2{color:var(--on-dark);font-size:21px;font-weight:600}
       .footer-logo{display:inline-block;background:var(--card);border-radius:16px;padding:14px 18px;max-width:100%}
       .footer-logo img{display:block;width:280px;max-width:100%;height:auto}
+      .footer-address{font-style:normal;margin-top:14px;line-height:1.55;color:var(--on-navy-muted)}
+      .footer-maps-btn{margin-top:16px}
+      .maps-btn{margin-top:18px}
       .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
       @media (max-width:760px){ .foot-grid{grid-template-columns:1fr} }
       footer.site a{color:var(--on-dark);font-weight:700}

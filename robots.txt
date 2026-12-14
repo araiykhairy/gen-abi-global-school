@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://genabiglobalschool.cv/sitemap.xml
