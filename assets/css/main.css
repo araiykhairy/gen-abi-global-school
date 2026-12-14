@@ -447,3 +447,49 @@
       .btn-pink:hover{background:var(--pink-hover)}
       @media (max-width:960px){ .ws-grid{grid-template-columns:1fr 1fr} }
       @media (max-width:560px){ .ws-grid{grid-template-columns:1fr} .ws-band{padding:32px 22px} }
+
+      /* ---- Kenapa Gen Abi ---- */
+      .why-section{padding:72px 0;background:var(--bg)}
+      .why-lead{max-width:780px;margin:0 auto;text-align:center}
+      .why-lead p{color:var(--muted);font-size:1.08rem;line-height:1.65}
+      .why-method{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0 34px}
+      .why-method span{border:2px solid var(--navy);border-radius:999px;padding:8px 14px;font-family:var(--font-heading);font-weight:700;color:var(--navy);background:#fff}
+      .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+      .why-card{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:22px;box-shadow:5px 5px 0 #DFF2FB}
+      .why-card:nth-child(2){box-shadow:5px 5px 0 #FDE7EC}
+      .why-card:nth-child(3){box-shadow:5px 5px 0 var(--yellow-soft)}
+      .why-card:nth-child(4){box-shadow:5px 5px 0 var(--yellow-soft)}
+      .why-card:nth-child(5){box-shadow:5px 5px 0 #DFF2FB}
+      .why-card:nth-child(6){box-shadow:5px 5px 0 #FDE7EC}
+      .why-num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--yellow);border:2px solid var(--navy);font-family:var(--font-heading);font-weight:800;color:var(--navy)}
+      .why-card h3{margin:14px 0 8px;font-size:1.18rem}
+      .why-card p{margin:0;color:var(--muted);line-height:1.55}
+      .why-inclusions{margin-top:26px;background:var(--navy);color:#fff;border-radius:20px;padding:26px}
+      .why-inclusions h3{color:#fff;margin:0 0 16px;text-align:center}
+      .why-inclusions ul{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;list-style:none;margin:0;padding:0}
+      .why-inclusions li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px;line-height:1.45;text-align:center}
+      .why-cta{text-align:center;margin-top:26px}
+      @media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}.why-inclusions ul{grid-template-columns:repeat(2,1fr)}}
+      @media(max-width:620px){
+       .why-section{padding:36px 0}
+       .why-lead h2{font-size:1.72rem}
+       .why-lead p{font-size:.9rem;line-height:1.48;margin-top:8px}
+       .why-foundation{display:none}
+       .why-method{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:6px;margin:16px -20px 18px;padding:2px 20px 6px;scrollbar-width:none}
+       .why-method::-webkit-scrollbar{display:none}
+       .why-method span{flex:0 0 auto;padding:5px 9px;font-size:.76rem;border-width:1.5px}
+       .why-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+       .why-card{padding:11px;border-radius:13px;box-shadow:3px 3px 0 #DFF2FB}
+       .why-num{width:24px;height:24px;font-size:.76rem;border-width:1.5px}
+       .why-card h3{font-size:.88rem;margin:8px 0 4px;line-height:1.22}
+       .why-card p{font-size:0;line-height:0}
+       .why-card p::after{content:attr(data-short);display:block;font-size:.78rem;line-height:1.35;color:var(--muted)}
+       .why-inclusions{margin-top:14px;padding:15px 12px;border-radius:15px}
+       .why-inclusions h3{font-size:.98rem;margin-bottom:10px}
+       .why-inclusions ul{grid-template-columns:repeat(2,1fr);gap:7px}
+       .why-inclusions li{padding:8px 7px;font-size:0;line-height:0;border-radius:10px}
+       .why-inclusions li::after{content:attr(data-short);display:block;font-size:.78rem;line-height:1.32}
+       .why-inclusions li:last-child{grid-column:1/-1}
+       .why-cta{margin-top:14px}
+       .why-cta .btn{padding:11px 18px;font-size:.92rem}
+      }
