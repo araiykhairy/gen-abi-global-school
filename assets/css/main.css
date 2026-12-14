@@ -64,6 +64,7 @@
       img{max-width:100%;display:block}
       .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
       section{padding:60px 0}
+      section[id]{scroll-margin-top:84px}
       .section-soft{background:var(--bg-soft)}
       .section-head{max-width:680px;margin-bottom:28px}
       .section-head h2{font-size:clamp(28px,4.5vw,40px);font-weight:600;margin-bottom:8px}
