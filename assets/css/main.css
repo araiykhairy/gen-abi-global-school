@@ -80,15 +80,9 @@
         position:sticky;top:0;z-index:50;background:var(--bg);
         border-bottom:2px solid var(--line-soft);
       }
-      .header-in{display:flex;align-items:center;gap:16px;padding:12px 0}
-      .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
-      .brand-dots{display:flex;gap:4px}
-      .brand-dots span{width:13px;height:13px;border-radius:50%;border:2px solid var(--navy)}
-      .brand-dots span:nth-child(1){background:var(--sky)}
-      .brand-dots span:nth-child(2){background:var(--pink)}
-      .brand-dots span:nth-child(3){background:var(--yellow)}
-      .brand-name{font-family:var(--font-heading);font-weight:700;font-size:21px;color:var(--ink);line-height:1.05}
-      .brand-sub{display:block;font-family:var(--font-body);font-weight:800;font-size:11px;letter-spacing:.22em;color:var(--muted)}
+      .header-in{display:flex;align-items:center;gap:16px;padding:8px 20px}
+      .brand{display:flex;align-items:center;text-decoration:none;min-height:44px;flex:none}
+      .brand-logo{display:block;height:60px;width:auto}
       nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
       nav.main a{
         color:var(--ink);text-decoration:none;font-weight:800;font-size:15.5px;
@@ -99,11 +93,13 @@
       nav.main a.nav-cta:hover{background:var(--yellow-hover)}
       @media (max-width:860px){ nav.main a:not(.nav-cta){display:none} }
       @media (max-width:480px){
-        .brand{gap:8px}
-        .brand-dots span{width:11px;height:11px}
-        .brand-name{font-size:18px}
-        .brand-sub{font-size:11px}
-        nav.main a.nav-cta{margin-left:4px;padding:9px 14px;font-size:14.5px}
+        .header-in{gap:8px;padding:7px 20px}
+        .brand-logo{height:42px}
+        nav.main a.nav-cta{margin-left:0;padding:8px 12px;font-size:14px;white-space:nowrap}
+      }
+      @media (max-width:360px){
+        .brand-logo{height:38px}
+        nav.main a.nav-cta{padding:8px 10px;font-size:13.5px}
       }
 
       /* ---------- Buttons ---------- */
@@ -397,6 +393,8 @@
       footer.site{background:var(--navy);color:var(--edge-light);padding:44px 0 110px}
       @media (min-width:761px){ footer.site{padding-bottom:44px} }
       footer.site h2{color:var(--on-dark);font-size:21px;font-weight:600}
+      .footer-logo{display:inline-block;background:var(--card);border-radius:16px;padding:14px 18px;max-width:100%}
+      .footer-logo img{display:block;width:280px;max-width:100%;height:auto}
       .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
       @media (max-width:760px){ .foot-grid{grid-template-columns:1fr} }
       footer.site a{color:var(--on-dark);font-weight:700}
